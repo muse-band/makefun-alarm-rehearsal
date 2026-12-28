@@ -1,8 +1,9 @@
 """One-sentence excuse, spoken by the alarm clock that refused to ring.
 
 The clock is not tired and it is not broken: it is an accomplice. It heard
-last night's bathroom-mirror rehearsal, so this morning it kept quiet and
-let the performance happen.
+last night's bathroom-mirror rehearsal of the sick voice, so at 6:15 it
+kept quiet and let the performance happen. Two clock times, one physical
+ritual, confession in the final clause.
 """
 
 import os
